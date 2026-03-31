@@ -15,3 +15,6 @@ airflow/logs/
 airflow/airflow.db
 
 data/raw/*.csv
+
+ecommerce_project/logs/
+ecommerce_project/target/
