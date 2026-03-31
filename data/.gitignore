@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+
+venv/
+.env
+
+.DS_Store
+
+*.duckdb
+
+target/
+dbt_packages/
+
+airflow/logs/
+airflow/airflow.db
+
+data/raw/*.csv
